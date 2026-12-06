@@ -1,18 +1,32 @@
-# React + Vite
+# React To-Do App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple task manager demonstrating React state, controlled inputs and list rendering.
 
-Currently, two official plugins are available:
+## Features
+- Add non-empty tasks.
+- Mark tasks as completed.
+- Delete individual tasks.
+- Update the task list immediately using React state.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Getting started
 
-## React Compiler
+```bash
+git clone https://github.com/himanshuji003/To-do-app.git
+cd To-do-app
+npm install
+npm run dev
+```
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Open the URL printed by Vite.
 
-Note: This will impact Vite dev & build performances.
+## Source files
+- src/App.jsx: task state and event handlers
+- src/App.css: application styling
+- src/main.jsx: React entry point
 
-## Expanding the ESLint configuration
+## Current limitations
+Tasks are stored in memory and reset on page refresh. Completion currently appends a text label rather than storing a separate completion flag.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+
+[Himanshu Kushwaha](https://github.com/himanshuji003)
